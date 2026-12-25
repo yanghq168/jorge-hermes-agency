@@ -1,4 +1,4 @@
-# 备份时间: 2026-12-25T03:30:01.848668
+# 备份时间: 2026-12-26T03:30:01.742814
 PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin
 HOME=/home/ubuntu
 USER=
